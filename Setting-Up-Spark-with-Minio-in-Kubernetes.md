@@ -191,7 +191,9 @@ docker tag sample-pyspark-app DOCKER_REGISTRY_URL/sample-pyspark-app
 docker push DOCKER_REGISTRY_URL/sample-pyspark-app
 ```
 
-9. Now that we have everything in place, lets deploy the sample spark application to kubernetes
+## Deploy Spark App in Kubernetes
+
+Now that we have everything in place, lets deploy the sample spark application to kubernetes
 
 ```yaml
 apiVersion: "sparkoperator.k8s.io/v1beta2"
@@ -236,7 +238,7 @@ spec:
       version: 3.3.1
 ```
 
-10. Deploy the YAML in Kubernetes
+Deploy the YAML in Kubernetes
 
 ```shell
 kubectl apply -f spark-app.yml
