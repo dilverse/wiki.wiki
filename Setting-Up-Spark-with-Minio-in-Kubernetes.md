@@ -236,6 +236,13 @@ spec:
     memory: "512m"
     labels:
       version: 3.3.1
+    env:
+      - name: AWS_REGION
+        value: us-east-1
+      - name: AWS_ACCESS_KEY_ID
+        value: MINIO_ACCESS_KEY
+      - name: AWS_SECRET_ACCESS_KEY
+        value: MINIO_SECRET_KEY
 ```
 
 Deploy the YAML in Kubernetes
