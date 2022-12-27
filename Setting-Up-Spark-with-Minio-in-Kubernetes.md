@@ -252,6 +252,16 @@ kubectl apply -f spark-app.yml
 ```
 Above YAML will deploy 1 drive and 2 executors into the kubernetes cluster that will run the spark application which reads the NYC taxi parquet data from Mino and writes the Iceberg table back to Minio in `s3://warehouse/k8/` bucket
 
+you can check that by running
+
+```
+kubectl -n spark-operator get pods
+```
+You will see something like below
+<img width="615" alt="image" src="https://user-images.githubusercontent.com/109769432/209717404-5eb1c9e5-dcf9-48e1-99ea-05d40424a53f.png">
+
+You can check the logs 
+
 If everything was successful, you should see the `s3://warehouse/k8/` have `nyc/taxis` created and have something like below
 
 ![image](https://user-images.githubusercontent.com/109769432/209239532-98a557a0-d0ee-412a-94cd-cc6d56af5b63.png) 
