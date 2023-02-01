@@ -109,6 +109,8 @@ RUN wget -P /opt/spark/jars https://repo1.maven.org/maven2/org/apache/hadoop/had
 RUN wget -P /opt/spark/jars https://repo1.maven.org/maven2/com/amazonaws/aws-java-sdk-bundle/1.12.172/aws-java-sdk-bundle-1.12.172.jar
 RUN wget -P /opt/spark/jars https://repo1.maven.org/maven2/software/amazon/awssdk/bundle/2.17.257/bundle-2.17.257.jar
 RUN wget -P /opt/spark/jars https://repo1.maven.org/maven2/software/amazon/awssdk/url-connection-client/2.17.257/url-connection-client-2.17.257.jar
+# Support for S3 magic committer...
+RUN wget -P /opt/spark/jars https://repo1.maven.org/maven2/org/apache/spark/spark-hadoop-cloud_2.12/3.3.1/spark-hadoop-cloud_2.12-3.3.1.jar
 # Bonus Nessie Jar if using Nessie Iceberg Catalog
 RUN wget -P /opt/spark/jars https://repo.maven.apache.org/maven2/org/projectnessie/nessie-spark-extensions-3.3_2.12/0.45.0/nessie-spark-extensions-3.3_2.12-0.45.0.jar
 ```
