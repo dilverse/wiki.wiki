@@ -5,6 +5,7 @@ In this page we will go through how to setup spark cluster in kubernetes along w
 We will use the helm charts from [this repo](https://github.com/GoogleCloudPlatform/spark-on-k8s-operator) to setup spark operator, in order for us to create iceberg tables in Minio we will need to pass additional environment variables to the `SparkApplication` for that we need to enable webhooks for spark operator. Use the below command to install spark-operator ([helm](https://helm.sh/) must be installed before the below step)
 
 ```shell
+helm repo add spark-operator https://googlecloudplatform.github.io/spark-on-k8s-operator
 helm install my-release spark-operator/spark-operator --namespace spark-operator --set webhook.enable=true
 ```
 
